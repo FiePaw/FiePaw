@@ -62,3 +62,28 @@ jobs:
           git add -A
           git diff --cached --quiet || git commit -m "chore: update stats [skip ci]"
           git push
+
+  popular-repos:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    timeout-minutes: 10
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Update Popular Repos table
+        run: python3 scripts/update_popular_repos.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit README changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || git commit -m "chore: update popular repos [skip ci]"
+          git pull --rebase origin main
+          git push origin main
