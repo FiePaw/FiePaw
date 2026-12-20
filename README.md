@@ -4,8 +4,8 @@
   <h1>FiePaw</h1>
   <p>Solo developer — building browser automation, web apps, CLI tools & Roblox games.</p>
 
-  <a href="https://aerocraft.my.id">
-    <img src="https://img.shields.io/badge/aerocraft.my.id-000?style=flat&logo=safari&logoColor=white" height="22" />
+  <a href="https://ryr.web.id">
+    <img src="https://img.shields.io/badge/ryr.web.id-000?style=flat&logo=safari&logoColor=white" height="22" />
   </a>
   <a href="https://github.com/FiePaw">
     <img src="https://img.shields.io/badge/GitHub-FiePaw-181717?style=flat&logo=github&logoColor=white" height="22" />
