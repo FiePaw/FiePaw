@@ -64,13 +64,15 @@
 
 ### 📁 Popular Repos
 
+<!-- POPULAR-REPOS:START -->
 | Repo | Lang | Stars |
 |------|------|-------|
+| [connect-control](https://github.com/FiePaw/connect-control) | Python | ⭐ 6 |
 | [AntiInternalKick-PM4](https://github.com/FiePaw/AntiInternalKick-PM4) | PHP | ⭐ 3 |
 | [RDPpy](https://github.com/FiePaw/RDPpy) | Python | ⭐ 3 |
 | [AeroCraft-Bot](https://github.com/FiePaw/AeroCraft-Bot) | JavaScript | ⭐ 2 |
-| [PAF-ModelQwen](https://github.com/FiePaw/PAF-ModelQwen) | Python | ⭐ 1 |
 | [BankUI](https://github.com/FiePaw/BankUI) | PHP | ⭐ 1 |
+<!-- POPULAR-REPOS:END -->
 
 ---
 
